@@ -1,0 +1,3 @@
+# Custom instructions for Copilot
+
+For every article-writing task in this repository, first read and follow the repository-root `AGENTS.md`. Keep each article in its own dated project folder under `articles/`, use the project templates, generate and score at least 24 distinct ideas from a new premise, and wait for the user's explicit idea selection before advancing. After selection, rename the folder while preserving its original `YYYYMMDD-HHmmss-` prefix. Do not invent research data, findings, citations, DOIs, ethics approvals, or publication requirements. See `docs/workflow.md` and `docs/idea-scoring.md`.
