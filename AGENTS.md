@@ -18,7 +18,7 @@ Repository ini mengelola banyak artikel secara bersamaan. **Setiap artikel adala
 
 1. **Baca konteks yang tersedia**: periksa `articles/README.md`, proyek yang sudah ada, dan template. Jangan mengubah proyek lama untuk memenuhi permintaan artikel baru.
 2. **Buat proyek baru** di `articles/` untuk setiap permintaan artikel baru, meskipun premisnya mirip. Jangan membuat folder baru untuk permintaan lanjutan yang jelas merujuk proyek yang sedang berjalan.
-3. **Nama awal folder** wajib memakai prefix waktu saat proyek dibuat: `YYYYMMDD-HHmmss-draft`, memakai waktu UTC. Catat timezone/UTC di `00-project.md`.
+3. **Nama awal folder** wajib memakai prefix waktu saat proyek dibuat: `YYYYMMDD-HHmmss-draft`, memakai waktu UTC. Catat timezone/UTC di `00-project.md`. Jika nama tujuan sudah ada, jangan menimpa atau mengubah timestamp; tambahkan akhiran angka ke slug, dimulai dari `-2` dan pilih angka terkecil yang belum dipakai (misalnya `YYYYMMDD-HHmmss-draft-2`). Terapkan aturan yang sama saat rename setelah pemilihan ide.
 4. **Isi berkas awal** dengan template proyek: `00-project.md`, `01-premise.md`, `02-idea-bank.md`, `03-decision-log.md`, `04-sources.md`, `05-outline.md`, `06-manuscript.md`, dan `07-submission-checklist.md`. Buat `idea-batches/` untuk batch ide, `references/` untuk sumber terverifikasi, dan `assets/` bila diperlukan. Jangan membuat file kosong tanpa fungsi.
 5. **Kembangkan premis menjadi sekurang-kurangnya 24 ide berbeda pada batch pertama.** Ide harus terkait premis tetapi bervariasi dalam fokus, konteks/populasi, pertanyaan, pendekatan, atau kontribusi. Jangan mengulang ide dengan sinonim.
 6. **Nilai setiap ide** dengan rubrik dan bobot `docs/idea-scoring.md`. Tampilkan skor tiap dimensi, total 0–100, alasan, asumsi/ketidakpastian, dan badge rekomendasi. Rekomendasi bukan keputusan pengguna.
@@ -40,7 +40,7 @@ Repository ini mengelola banyak artikel secara bersamaan. **Setiap artikel adala
 ## Setelah pengguna memilih ide
 
 1. Catat pilihan, tanggal UTC, perubahan dari ide awal, alasan pengguna (jika disampaikan), dan pertanyaan terbuka di `03-decision-log.md`.
-2. **Ganti nama folder** dengan mempertahankan prefix tanggal-waktu persis: `YYYYMMDD-HHmmss-judul-valid`. Buat slug yang ringkas, terbaca, dan aman; jangan menimpa proyek lain.
+2. **Ganti nama folder** dengan mempertahankan prefix tanggal-waktu persis: `YYYYMMDD-HHmmss-judul-valid`. Buat slug yang ringkas, terbaca, dan aman. Jika nama tujuan sudah dipakai, tambahkan akhiran angka terkecil yang belum dipakai (`-2`, `-3`, dan seterusnya); jangan menimpa proyek atau mengubah prefix waktu.
 3. Perbarui `00-project.md` dengan judul kerja, ide terpilih, status tahap, dan target publikasi bila diketahui. Simpan ide lain, skor, dan keputusan penolakan sebagai jejak.
 4. Lanjut ke tahap berikutnya yang diminta atau sesuai `docs/workflow.md`: validasi pertanyaan/kelayakan, penelusuran sumber, outline, lalu penulisan bertahap.
 5. Jangan mengubah folder atau isi proyek yang tidak berkaitan.

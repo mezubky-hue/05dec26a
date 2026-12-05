@@ -5,6 +5,7 @@ Proyek artikel berjalan bertahap. Folder proyek memuat artefak setiap tahap agar
 ## Tahap 1 — Premis dan batch ide
 
 - Buat folder proyek bertimestamp UTC `articles/YYYYMMDD-HHmmss-draft/` dan isi template proyek.
+- Jika nama folder yang akan dibuat sudah ada, pertahankan timestamp UTC dan tambahkan `-2`, `-3`, dan seterusnya pada slug; pilih angka terkecil yang belum dipakai dan jangan menimpa proyek.
 - Catat premis asli apa adanya; pisahkan interpretasi dan asumsi AI.
 - Buat `idea-batches/batch-01.md` dengan sedikitnya 24 ide substantif yang berbeda, ID `B01-I01` dan seterusnya.
 - Nilai seluruh ide berdasarkan `docs/idea-scoring.md`. Status awal setiap ide `🟡 DIPERTIMBANGKAN`; badge rekomendasi terpisah.
@@ -29,6 +30,7 @@ Pemicu: pengguna menyebut ID ide atau menyetujui kandidat dengan jelas.
 - Tandai ide lain `❌ DITOLAK` hanya jika pengguna secara eksplisit menolaknya; sisanya tetap `🟡 DIPERTIMBANGKAN` atau tandai tidak aktif tanpa menyebut penolakan.
 - Catat keputusan di `03-decision-log.md` dan ubah status batch menjadi `SELESAI — IDE DIPILIH`.
 - Rename folder dengan mempertahankan prefix waktu `YYYYMMDD-HHmmss-judul-ringkas/`; perbarui metadata.
+- Jika nama tujuan rename sudah ada, tambahkan akhiran angka terkecil yang belum dipakai pada slug tanpa mengubah prefix waktu atau menimpa folder.
 - Lanjutkan ke validasi desain dan kelayakan. Jika konteks penting belum ada, tanyakan secara terarah.
 
 ## Tahap 3 — Validasi dan rancangan
