@@ -11,6 +11,7 @@ Sebelum mengerjakan permintaan artikel, baca `AGENTS.md`. Setiap artikel memilik
 - `AGENTS.md` — aturan kerja persisten bagi asisten AI.
 - `.github/copilot-instructions.md` — instruksi khusus Copilot yang merujuk aturan root.
 - `articles/` — proyek artikel mandiri; lihat `articles/README.md`.
+- `prompts/` — template prompt pasif yang siap disalin pengguna; tidak dijalankan otomatis.
 - `templates/article-project/` — berkas awal setiap proyek dan template batch ide.
 - `docs/idea-scoring.md` — kriteria dan bobot penilaian.
 - `docs/workflow.md` — alur proyek dari premis ke kesiapan submit.
