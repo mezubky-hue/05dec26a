@@ -1,51 +1,59 @@
 # Alur hidup proyek artikel
 
-Proyek artikel berjalan bertahap. Folder proyek memuat artefak setiap tahap agar keputusan dapat dilacak dan sesi selanjutnya bisa melanjutkan tanpa mengulang konteks.
+Proyek artikel berjalan bertahap. Folder proyek memuat artefak setiap tahap agar sesi selanjutnya bisa melanjutkan tanpa mengulang konteks. Detail setiap batch ide berada di file terpisah.
 
-## Tahap 1 — Premis dan ide
+## Tahap 1 — Premis dan batch ide
 
-Pemicu: pengguna memberi premis pendek atau meminta ide artikel baru.
+- Buat folder proyek bertimestamp UTC `articles/YYYYMMDD-HHmmss-draft/` dan isi template proyek.
+- Catat premis asli apa adanya; pisahkan interpretasi dan asumsi AI.
+- Buat `idea-batches/batch-01.md` dengan sedikitnya 24 ide substantif yang berbeda, ID `B01-I01` dan seterusnya.
+- Nilai seluruh ide berdasarkan `docs/idea-scoring.md`. Status awal setiap ide `🟡 DIPERTIMBANGKAN`; badge rekomendasi terpisah.
+- Perbarui `02-idea-bank.md` sebagai indeks ringkas dan `03-decision-log.md` sebagai log.
+- Berhenti dan minta pengguna memilih, meminta revisi/penggabungan, atau menyatakan tidak ada yang cocok.
 
-- Buat direktori bertimestamp UTC `articles/YYYYMMDD-HHmmss-draft/`.
-- Salin/isi berkas template dari `templates/article-project/`.
-- Catat premis asli apa adanya; ringkasan/interpretasi AI dipisahkan dan diberi label.
-- Buat sedikitnya 24 ide yang substantif dan beragam.
-- Nilai semua ide dengan rubrik `docs/idea-scoring.md`; jelaskan alasan, asumsi, dan kebutuhan validasi.
-- Tandai maksimal tiga kandidat yang paling kuat dengan `⭐ REKOMENDASI UTAMA`.
-- Berhenti dan minta pengguna memilih atau memberi revisi.
+## Siklus batch berikutnya
+
+- Jika pengguna menyatakan tidak ada yang cocok/menolak batch, ubah statusnya menjadi `DITOLAK — BATCH BARU DIMINTA`, tandai ide yang secara jelas ditolak `❌ DITOLAK`, dan catat alasannya/preferensi di log serta indeks.
+- Buat file baru, misalnya `idea-batches/batch-02.md`, bukan menimpa batch lama. Batch lanjutan biasanya 8 ide (5–12 sesuai kebutuhan) dengan ID unik `B02-I01` dan seterusnya.
+- Gunakan konteks ringkas dari indeks dan log untuk menghindari tema/arah yang ditolak; buka batch detail lama hanya jika perlu memeriksa kemiripan.
+- Terapkan rubrik skor yang sama. Semua ide baru berstatus `🟡 DIPERTIMBANGKAN`; jangan tandai kandidat rekomendasi sebagai terpilih.
+- Perbarui indeks jumlah batch/ide, tema yang dihindari, masukan pengguna, ringkasan rekomendasi, dan status batch aktif. Berhenti lagi menunggu keputusan.
+- Ulangi hanya bila pengguna meminta/mengindikasikan batch sebelumnya tidak cocok; jangan membuat batch berulang tanpa diminta.
+- Jika pengguna hanya diam atau tidak menyebut ide tertentu, jangan menyimpulkan semua ide ditolak. Minta klarifikasi.
 
 ## Tahap 2 — Keputusan ide
 
-Pemicu: pengguna menyebut ide yang dipilih, atau menyetujui kandidat dengan jelas.
+Pemicu: pengguna menyebut ID ide atau menyetujui kandidat dengan jelas.
 
-- Catat keputusan di `03-decision-log.md`; jangan menghapus alternatif.
-- Rename folder, pertahankan prefix waktu, dan gunakan slug judul ide terpilih: `YYYYMMDD-HHmmss-judul-ringkas/`.
-- Tetapkan status `ide-terpilih` pada metadata proyek dan update ringkasan/outline.
-- Jika pengguna belum menentukan bidang, konteks, populasi, atau batasan yang menentukan kelayakan, ajukan pertanyaan terarah dan tandai yang belum diketahui.
+- Ubah tepat ide terpilih menjadi `✅ TERPILIH`; bila pengguna menyebut ide sendiri, catat teks dan konfirmasi sebagai pilihan (buat ID keputusan bila perlu).
+- Tandai ide lain `❌ DITOLAK` hanya jika pengguna secara eksplisit menolaknya; sisanya tetap `🟡 DIPERTIMBANGKAN` atau tandai tidak aktif tanpa menyebut penolakan.
+- Catat keputusan di `03-decision-log.md` dan ubah status batch menjadi `SELESAI — IDE DIPILIH`.
+- Rename folder dengan mempertahankan prefix waktu `YYYYMMDD-HHmmss-judul-ringkas/`; perbarui metadata.
+- Lanjutkan ke validasi desain dan kelayakan. Jika konteks penting belum ada, tanyakan secara terarah.
 
 ## Tahap 3 — Validasi dan rancangan
 
-- Perjelas pertanyaan penelitian, tujuan, kontribusi yang diharapkan, unit analisis, lingkup, dan jenis artikel.
-- Identifikasi kebutuhan literatur, akses data/bahan, metode, etik, waktu, dan sumber daya.
-- Lakukan pencarian sumber sesuai kemampuan yang tersedia; simpan catatan query, tanggal, sumber, dan status verifikasi. Jangan mengklaim pencarian komprehensif jika tidak dilakukan.
-- Pertahankan klaim kebaruan sebagai hipotesis sampai penelusuran literatur mendukungnya.
-- Perbarui `04-sources.md` dan `05-outline.md`; sepakati desain sebelum menulis hasil seolah sudah ada.
+- Perjelas pertanyaan, tujuan, kontribusi, unit analisis, lingkup, dan jenis artikel.
+- Identifikasi literatur, akses data/bahan, metode, etik, waktu, dan sumber daya.
+- Simpan query/tanggal/sumber/status verifikasi; jangan klaim pencarian komprehensif jika tidak dilakukan.
+- Pertahankan klaim kebaruan sebagai hipotesis sampai penelusuran mendukungnya.
+- Perbarui `04-sources.md` dan `05-outline.md`; sepakati desain sebelum menulis hasil.
 
 ## Tahap 4 — Penulisan dan penelaahan
 
 - Tulis bertahap sesuai jenis artikel, metode aktual, bukti terverifikasi, dan target publikasi.
-- Gunakan `06-manuscript.md`; sesuaikan struktur/format hanya berdasarkan pedoman resmi target.
+- Gunakan `06-manuscript.md`; sesuaikan dengan pedoman resmi target.
 - Tandai placeholder dan fakta yang menunggu konfirmasi; jangan menyamarkan celah bukti.
-- Tinjau koherensi pertanyaan–metode–hasil–kesimpulan, akurasi sitasi, etika, batasan, dan deklarasi.
+- Tinjau koherensi pertanyaan–metode–hasil–kesimpulan, sitasi, etika, keterbatasan, dan deklarasi.
 
 ## Tahap 5 — Kesiapan submit
 
 - Isi `07-submission-checklist.md` setelah jurnal/prosiding target dipastikan.
 - Periksa author guidelines resmi terbaru, file yang diminta, anonimisasi, lisensi/biaya bila relevan, dan kebijakan AI.
-- Submit-ready bukan jaminan penerimaan. Semua penulis harus menyetujui naskah final dan penulis korespondensi bertanggung jawab atas pengiriman.
+- Submit-ready bukan jaminan penerimaan. Semua penulis harus menyetujui naskah final.
 
-## Status standar
+## Status proyek
 
-`premis-baru` → `ide-dikembangkan` → `menunggu-pilihan` → `ide-terpilih` → `validasi` → `outline` → `penulisan` → `review-internal` → `siap-submit` → `terkirim`.
+`premis-baru` → `ide-dikembangkan` → `menunggu-pilihan` ↔ `batch-lanjutan` → `ide-terpilih` → `validasi` → `outline` → `penulisan` → `review-internal` → `siap-submit` → `terkirim`.
 
-Gunakan status yang sesuai kenyataan; jangan melompati keputusan pengguna atau menandai tahap selesai tanpa bukti/konfirmasi.
+Jangan melompati keputusan pengguna atau menandai tahap selesai tanpa bukti/konfirmasi.

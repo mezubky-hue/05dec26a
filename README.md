@@ -1,26 +1,24 @@
-# AI-Friendly Scientific Article Studio
+# 05dec26a
 
-Repository ini adalah ruang kerja untuk mengelola **banyak proyek artikel ilmiah**. Setiap artikel memiliki folder proyek sendiri di `articles/`; ide, keputusan, sumber, draf, dan checklist antarartikel tidak dicampur.
+Repository ini adalah ruang kerja AI-friendly untuk mengelola banyak proyek penulisan artikel ilmiah secara terpisah.
 
-## Aturan penting untuk sesi AI
+## Aturan sesi AI
 
-Sebelum mengerjakan permintaan artikel, baca `AGENTS.md` dan ikuti alur proyek di dalamnya. Aturan ini menetapkan pembuatan folder artikel bertanggal, pengembangan premis menjadi kumpulan ide yang dinilai, rekomendasi ide, serta perubahan nama folder setelah pengguna memilih ide.
+Sebelum mengerjakan permintaan artikel, baca `AGENTS.md`. Setiap artikel memiliki folder proyek sendiri di `articles/`. Ide disimpan per batch dalam file terpisah untuk menjaga konteks tetap hemat. Status setiap ide harus eksplisit; bila satu batch tidak cocok, batch baru dibuat dari masukan pengguna tanpa menghapus batch lama. Pilihan pengguna diperlukan sebelum masuk tahap berikutnya.
 
-## Struktur
+## Struktur utama
 
-- `AGENTS.md` — aturan kerja persisten bagi asisten AI/coding agent.
-- `.github/copilot-instructions.md` — instruksi khusus Copilot; merujuk aturan root.
-- `articles/` — satu folder per proyek artikel; lihat `articles/README.md`.
-- `templates/article-project/` — berkas awal untuk setiap proyek baru.
-- `docs/idea-scoring.md` — rubrik dan bobot penilaian ide.
-- `docs/workflow.md` — tahap proyek dari premis hingga siap submit.
+- `AGENTS.md` — aturan kerja persisten bagi asisten AI.
+- `.github/copilot-instructions.md` — instruksi khusus Copilot yang merujuk aturan root.
+- `articles/` — proyek artikel mandiri; lihat `articles/README.md`.
+- `templates/article-project/` — berkas awal setiap proyek dan template batch ide.
+- `docs/idea-scoring.md` — kriteria dan bobot penilaian.
+- `docs/workflow.md` — alur proyek dari premis ke kesiapan submit.
 
-## Memulai proyek artikel
+## Memulai
 
-Berikan premis awal dalam satu kalimat atau paragraf, serta konteks tambahan bila tersedia. Asisten membuat folder proyek baru dengan prefix tanggal-waktu, mencatat premis, dan menyusun **sekurang-kurangnya 24 ide** dengan penilaian transparan. Asisten tidak memilih ide final atas nama pengguna. Setelah pengguna memilih, folder diganti namanya dengan tetap mempertahankan prefix waktu dan berkas keputusan diperbarui.
+Berikan premis awal satu kalimat/paragraf. Batch pertama menghasilkan sekurang-kurangnya 24 ide berbeda yang dinilai dan disimpan dalam file batch tersendiri. Jika semua opsi tidak cocok, nyatakan demikian atau beri masukan; asisten mempertahankan batch lama dan membuat batch lanjutan dengan ID baru. Pilih sebuah ide secara eksplisit untuk melanjutkan ke validasi, outline, dan penulisan.
 
-Contoh nama: `articles/20261205-143015-dampak-literasi-digital/`.
+## Prinsip ilmiah
 
-## Prinsip ilmiah dan publikasi
-
-Kerangka naskah dan checklist publikasi dapat ditambahkan di dalam setiap proyek setelah ide dipilih. Template penerbit tujuan selalu diutamakan. AI tidak boleh mengarang data, referensi, DOI, hasil, persetujuan etik, atau kebijakan jurnal. Penulis manusia bertanggung jawab atas validitas, etika, transparansi, dan naskah final. Lihat `docs/workflow.md` dan `templates/article-project/`.
+Template publikasi tujuan selalu diutamakan. AI tidak boleh mengarang data, hasil, kutipan, referensi, DOI, atau persetujuan etik. Penulis manusia bertanggung jawab atas validitas, etika, transparansi, dan naskah final.
