@@ -29,3 +29,15 @@
 - [ ] Surat pengantar dan semua berkas tambahan yang diminta siap.
 - [ ] Semua placeholder dan instruksi internal telah dihapus.
 - [ ] Naskah final dibaca oleh penulis korespondensi dan siap dikirim.
+
+## Catatan verifikasi target (isi bila relevan)
+
+Bagian ini adalah catatan kerja opsional, bukan daftar persyaratan universal. Isi setelah target publikasi diketahui dan periksa sumber resmi target; tulis `Tidak relevan` atau `Belum diverifikasi` bila sesuai.
+
+| Aspek | Ketentuan yang ditemukan | Sumber resmi | Tanggal pemeriksaan (UTC) |
+|---|---|---|---|
+| Indeks/akreditasi yang diminta | [belum diverifikasi / tidak relevan] | [URL atau dokumen resmi] | [tanggal / belum diperiksa] |
+| Batas panjang dan format | [belum diverifikasi] | [URL atau dokumen resmi] | [tanggal / belum diperiksa] |
+| Etik, persetujuan, dan data | [belum diverifikasi / tidak relevan] | [URL atau dokumen resmi] | [tanggal / belum diperiksa] |
+| Kebijakan AI | [belum diverifikasi] | [URL atau dokumen resmi] | [tanggal / belum diperiksa] |
+| Biaya, lisensi, atau berkas tambahan | [belum diverifikasi / tidak relevan] | [URL atau dokumen resmi] | [tanggal / belum diperiksa] |
