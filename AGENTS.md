@@ -26,6 +26,12 @@ Repository ini mengelola banyak artikel secara bersamaan. **Setiap artikel adala
 8. **Berhenti pada gerbang keputusan.** Minta pengguna memilih ID, meminta revisi/penggabungan, atau menyatakan tidak ada yang cocok. Jangan menetapkan ide final atau melanjutkan outline/naskah sebelum pilihan eksplisit.
 9. Bila premis terlalu samar, tandai asumsi dan ajukan pertanyaan terpenting. Jika ide tidak bisa disusun tanpa informasi material, tanyakan klarifikasi yang diperlukan.
 
+## Memilih proyek untuk permintaan lanjutan
+
+- Jika pengguna menyebut folder, judul, ID proyek, atau ID ide yang mengidentifikasi proyek, lanjutkan proyek tersebut.
+- Jika pengguna meminta melanjutkan artikel tanpa menyebut proyek, periksa metadata/status proyek yang ada. Lanjutkan hanya bila ada tepat satu proyek yang jelas cocok; jika beberapa proyek masih mungkin, minta pengguna menentukan proyek sebelum mengubah berkas.
+- Jangan memilih proyek hanya karena foldernya paling baru, urutan direktori, atau rekomendasi AI. Jika pengguna secara eksplisit meminta artikel baru, buat proyek baru sesuai aturan penamaan.
+
 ## Siklus pilihan dan batch ide berikutnya
 
 1. Jika pengguna memilih satu ide, ubah status ide itu menjadi `✅ TERPILIH`, catat ID dan konfirmasi di `03-decision-log.md`, tandai alternatif yang secara eksplisit ditolak sebagai `❌ DITOLAK`, lalu ikuti aturan rename dan lanjutkan ke tahap berikutnya. Jangan menganggap tidak dipilih berarti ditolak.

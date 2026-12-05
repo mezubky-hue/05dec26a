@@ -2,6 +2,12 @@
 
 Proyek artikel berjalan bertahap. Folder proyek memuat artefak setiap tahap agar sesi selanjutnya bisa melanjutkan tanpa mengulang konteks. Detail setiap batch ide berada di file terpisah.
 
+## Memilih proyek untuk permintaan lanjutan
+
+- Gunakan folder, judul, ID proyek, atau ID ide yang disebut pengguna untuk menentukan proyek secara langsung.
+- Untuk permintaan melanjutkan artikel yang tidak menyebut proyek, periksa metadata/status proyek. Jika tepat satu proyek jelas cocok, lanjutkan proyek itu; jika ada beberapa kandidat yang masuk akal, minta pengguna memilih sebelum mengubah berkas.
+- Jangan menebak berdasarkan timestamp terbaru atau urutan folder. Permintaan eksplisit untuk membuat artikel baru selalu memulai proyek baru.
+
 ## Tahap 1 — Premis dan batch ide
 
 - Buat folder proyek bertimestamp UTC `articles/YYYYMMDD-HHmmss-draft/` dan isi template proyek.
