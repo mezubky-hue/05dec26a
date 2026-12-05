@@ -7,4 +7,5 @@ Folder ini menyimpan riwayat pemeriksaan QA repository. Buat satu laporan baru p
 | Tanggal (UTC) | Topik | Hasil | Laporan |
 |---|---|---|---|
 | 2026-12-05 09:27:38 | Alur proyek artikel dan temuan QA terdahulu | Tindak lanjut selesai; 7 commit lokal di `main` | [Laporan QA](./reports/2026-12-05-092738-article-project-workflow.md) |
+| 2026-12-05 09:32:48 | Review perubahan QA dan otomasi artikel | Validasi hijau; 1 temuan format minor dicatat, belum diperbaiki | [Laporan QA](./reports/2026-12-05-093248-main-followup.md) |
 
