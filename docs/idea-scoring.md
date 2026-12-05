@@ -34,9 +34,9 @@ Skor total tidak menggantikan pemeriksaan etika. Jika ada hambatan etik, privasi
 
 ## Format tabel bank ide
 
-Sertakan tabel dengan kolom: `ID`, `Ide/pertanyaan kerja`, `Fokus atau kontribusi yang diharapkan`, `Relevansi /20`, `Fokus /15`, `Kontribusi /20`, `Kelayakan /20`, `Data /15`, `Etik /10`, `Total /100`, `Badge`, `Alasan dan asumsi penting`.
+Di tabel bank ide, kolom dimensi selalu menampilkan **nilai berbobot**, bukan skor mentah 1–5. Hitung setiap nilai sebagai `skor mentah / 5 × bobot`; misalnya skor mentah 4 pada relevansi menghasilkan `16` di kolom `Relevansi /20`. Total `/100` adalah jumlah enam nilai berbobot. Nilai mentah boleh dicatat sebagai informasi tambahan, tetapi harus diberi label terpisah dan tidak menggantikan nilai berbobot pada kolom-kolom ini.
 
-Cantumkan skor mentah 1–5 atau nilai berbobot dengan jelas. Rekomendasi paling informatif memuat kalimat alasan dan faktor yang dapat mengubah peringkat. Untuk daftar 24+ ide, ringkasan kandidat utama boleh ditampilkan di depan, tetapi seluruh daftar skor harus tetap tersedia di berkas bank ide.
+Sertakan tabel dengan kolom: `ID`, `Ide/pertanyaan kerja`, `Fokus atau kontribusi yang diharapkan`, `Relevansi /20`, `Fokus /15`, `Kontribusi /20`, `Kelayakan /20`, `Data /15`, `Etik /10`, `Total /100`, `Status`, `Badge rekomendasi/validasi`, `Alasan dan asumsi penting`. Rekomendasi paling informatif memuat alasan dan faktor yang dapat mengubah peringkat. Untuk daftar 24+ ide, ringkasan kandidat utama boleh ditampilkan di depan, tetapi seluruh daftar skor harus tetap tersedia di berkas batch.
 
 ## Larangan interpretasi
 
