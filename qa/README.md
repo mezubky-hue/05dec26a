@@ -1,0 +1,10 @@
+# Arsip QA
+
+Folder ini menyimpan riwayat pemeriksaan QA repository. Buat satu laporan baru per putaran di `reports/`, jangan menimpa laporan lama. Gunakan nama `YYYY-MM-DD-HHmmss-topik.md` dalam UTC dan tambahkan tautannya ke indeks berikut.
+
+## Riwayat
+
+| Tanggal (UTC) | Topik | Hasil | Laporan |
+|---|---|---|---|
+| 2026-12-05 09:27:38 | Alur proyek artikel dan temuan QA terdahulu | Tindak lanjut selesai; 7 commit lokal di `main` | [Laporan QA](./reports/2026-12-05-092738-article-project-workflow.md) |
+
