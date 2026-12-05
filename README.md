@@ -14,6 +14,7 @@ Sebelum mengerjakan permintaan artikel, baca `AGENTS.md`. Setiap artikel memilik
 - `templates/article-project/` — berkas awal setiap proyek dan template batch ide.
 - `docs/idea-scoring.md` — kriteria dan bobot penilaian.
 - `docs/workflow.md` — alur proyek dari premis ke kesiapan submit.
+- `docs/examples/article-project-flow.md` — contoh sintetis alur batch dan keputusan, terpisah dari `articles/`.
 - `scripts/validate_articles.py` — pemeriksaan struktur proyek, batch, skor, status, ID, dan tautan lokal.
 
 ## Memulai
