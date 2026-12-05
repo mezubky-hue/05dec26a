@@ -216,7 +216,8 @@ class Validator:
             return
         if sorted(batches) != list(range(1, max(batches) + 1)):
             self.error(batch_dir, None, "nomor batch harus berurutan mulai dari 01")
-        self.validate_index(project, sorted(batches))
+        if (project / "02-idea-bank.md").is_file():
+            self.validate_index(project, sorted(batches))
 
         project_ideas: dict[str, str] = {}
         for number, path in sorted(batches.items()):

@@ -14,10 +14,13 @@ Sebelum mengerjakan permintaan artikel, baca `AGENTS.md`. Setiap artikel memilik
 - `templates/article-project/` — berkas awal setiap proyek dan template batch ide.
 - `docs/idea-scoring.md` — kriteria dan bobot penilaian.
 - `docs/workflow.md` — alur proyek dari premis ke kesiapan submit.
+- `scripts/validate_articles.py` — pemeriksaan struktur proyek, batch, skor, status, ID, dan tautan lokal.
 
 ## Memulai
 
 Berikan premis awal satu kalimat/paragraf. Batch pertama menghasilkan sekurang-kurangnya 24 ide berbeda yang dinilai dan disimpan dalam file batch tersendiri. Jika semua opsi tidak cocok, nyatakan demikian atau beri masukan; asisten mempertahankan batch lama dan membuat batch lanjutan dengan ID baru. Pilih sebuah ide secara eksplisit untuk melanjutkan ke validasi, outline, dan penulisan.
+
+Jalankan `python scripts/validate_articles.py` untuk memvalidasi proyek artikel; CI juga menjalankan validasi dan tesnya pada push serta pull request.
 
 ## Prinsip ilmiah
 
