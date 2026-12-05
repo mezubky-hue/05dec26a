@@ -28,6 +28,10 @@ Badge ranking seperti `⭐ REKOMENDASI UTAMA` dan peringatan `⚠️ PERLU VALID
 
 Ketidakpilihan tanpa pernyataan eksplisit tidak otomatis berarti penolakan. Tanyakan bila tidak jelas.
 
+### Contoh penolakan seluruh batch
+
+Jika pengguna berkata, misalnya, “Tidak ada yang cocok; buat batch baru yang lebih berfokus pada pendidikan vokasi,” catat batch saat ini sebagai `DITOLAK — BATCH BARU DIMINTA` dan ubah semua ide di batch itu menjadi `❌ DITOLAK`. Catat kalimat pengguna sebagai alasan batch di log keputusan dan ringkas preferensi baru serta tema yang perlu dihindari di indeks. Jangan mengarang alasan penolakan berbeda untuk tiap ide; gunakan alasan tingkat batch bila pengguna tidak memberi alasan per ide.
+
 ## Hemat konteks saat membuat batch baru
 
 Sebelum batch lanjutan, baca hanya: metadata proyek (`00-project.md`), premis (`01-premise.md`), indeks (`02-idea-bank.md`), log keputusan (`03-decision-log.md`), dan bagian ringkasan batch terdahulu. Detail lengkap batch lama dibuka hanya untuk membandingkan ide yang berpotensi mirip. Setelah dibuat, perbarui indeks dengan jumlah/status dan ringkasan tema batch—jangan menyalin semua ide ke indeks.
